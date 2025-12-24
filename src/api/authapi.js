@@ -16,6 +16,6 @@ export const logoutUser = (data) => {
 };
 
 //Get logged-in user (auth check)
-export const profile = (data) => {
+export const getMe = (data) => {
   return api.get("/auth/me");
 };
