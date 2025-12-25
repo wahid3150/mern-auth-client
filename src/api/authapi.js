@@ -12,7 +12,7 @@ export const loginUser = (data) => {
 
 //Logout
 export const logoutUser = (data) => {
-  return api.post("/auth/logout", data);
+  return api.post("/auth/logout", {}, { withCredentials: true });
 };
 
 //Get logged-in user (auth check)
